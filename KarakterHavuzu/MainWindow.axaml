@@ -1,0 +1,103 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="KarakterHavuzu.MainWindow"
+        Title="Karakter Havuzu - OOP Seçim Ekranı"
+        Width="760" Height="480"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen"
+        Background="#181A24">
+
+  <Grid Margin="20" ColumnDefinitions="240, 20, *">
+    <!-- SOL PANEL: Karakter Havuzu Listesi -->
+    <Border Grid.Column="0" Background="#202432" CornerRadius="12" Padding="15">
+      <StackPanel Spacing="12">
+        <TextBlock Text="KARAKTER HAVUZU" FontSize="15" FontWeight="Bold" Foreground="#F1C40F" Margin="0,0,0,5"/>
+
+        <Button Name="BtnSavasci" Click="KarakterSec_Click" Tag="Savasci"
+                HorizontalAlignment="Stretch" Padding="12" CornerRadius="8" Background="#2C3144">
+          <StackPanel Orientation="Horizontal" Spacing="10">
+            <TextBlock Text="⚔️" FontSize="20"/>
+            <StackPanel>
+              <TextBlock Text="Savaşçı" FontWeight="Bold" Foreground="White"/>
+              <TextBlock Text="Yakın Dövüş / Tank" FontSize="11" Foreground="#A0A8C0"/>
+            </StackPanel>
+          </StackPanel>
+        </Button>
+
+        <Button Name="BtnBuyucu" Click="KarakterSec_Click" Tag="Buyucu"
+                HorizontalAlignment="Stretch" Padding="12" CornerRadius="8" Background="#2C3144">
+          <StackPanel Orientation="Horizontal" Spacing="10">
+            <TextBlock Text="🔮" FontSize="20"/>
+            <StackPanel>
+              <TextBlock Text="Büyücü" FontWeight="Bold" Foreground="White"/>
+              <TextBlock Text="Yüksek Büyü Hasarı" FontSize="11" Foreground="#A0A8C0"/>
+            </StackPanel>
+          </StackPanel>
+        </Button>
+
+        <Button Name="BtnOkcu" Click="KarakterSec_Click" Tag="Okcu"
+                HorizontalAlignment="Stretch" Padding="12" CornerRadius="8" Background="#2C3144">
+          <StackPanel Orientation="Horizontal" Spacing="10">
+            <TextBlock Text="🏹" FontSize="20"/>
+            <StackPanel>
+              <TextBlock Text="Okçu" FontWeight="Bold" Foreground="White"/>
+              <TextBlock Text="Kritik Vuruş / Çevik" FontSize="11" Foreground="#A0A8C0"/>
+            </StackPanel>
+          </StackPanel>
+        </Button>
+      </StackPanel>
+    </Border>
+
+    <!-- SAĞ PANEL: Seçili Karakter Detayları -->
+    <Border Grid.Column="2" Background="#202432" CornerRadius="12" Padding="24">
+      <Grid RowDefinitions="Auto, *, Auto">
+        <!-- Üst Başlık -->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="15" Margin="0,0,0,15">
+          <Border Name="BrdSimge" Width="64" Height="64" CornerRadius="32" Background="#E74C3C">
+            <TextBlock Name="TxtSimge" Text="⚔️" FontSize="30" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+          </Border>
+          <StackPanel VerticalAlignment="Center">
+            <TextBlock Name="TxtSinifAdi" Text="Savaşçı" FontSize="24" FontWeight="Bold" Foreground="White"/>
+            <TextBlock Name="TxtAltBaslik" Text="Karakter Sınıfı" FontSize="13" Foreground="#A0A8C0"/>
+          </StackPanel>
+        </StackPanel>
+
+        <!-- Orta: Açıklama ve İstatistikler -->
+        <StackPanel Grid.Row="1" Spacing="16">
+          <TextBlock Name="TxtAciklama" TextWrapping="Wrap" Foreground="#D0D6E8" FontSize="14" LineHeight="20"/>
+
+          <StackPanel Spacing="6">
+            <Grid ColumnDefinitions="*, Auto">
+              <TextBlock Text="Maksimum Can (HP)" Foreground="#A0A8C0" FontSize="12"/>
+              <TextBlock Name="TxtCanDegeri" Grid.Column="1" Text="140 HP" Foreground="#2ECC71" FontWeight="Bold" FontSize="12"/>
+            </Grid>
+            <ProgressBar Name="PbCan" Minimum="0" Maximum="150" Value="140" Height="10" Foreground="#2ECC71" Background="#141620" CornerRadius="5"/>
+          </StackPanel>
+
+          <StackPanel Spacing="6">
+            <Grid ColumnDefinitions="*, Auto">
+              <TextBlock Text="Temel Saldırı Gücü" Foreground="#A0A8C0" FontSize="12"/>
+              <TextBlock Name="TxtGucDegeri" Grid.Column="1" Text="22 Güç" Foreground="#E67E22" FontWeight="Bold" FontSize="12"/>
+            </Grid>
+            <ProgressBar Name="PbGuc" Minimum="0" Maximum="40" Value="22" Height="10" Foreground="#E67E22" Background="#141620" CornerRadius="5"/>
+          </StackPanel>
+
+          <!-- Saldırı Testi Sonucu -->
+          <Border Background="#181A24" CornerRadius="8" Padding="12">
+            <TextBlock Name="TxtSaldiriSonucu" Text="Saldırı testi için aşağıdaki butona basabilirsin." Foreground="#F1C40F" FontSize="13"/>
+          </Border>
+        </StackPanel>
+
+        <!-- Alt: Aksiyon Butonları -->
+        <Grid Grid.Row="2" ColumnDefinitions="*, 12, *" Margin="0,15,0,0">
+          <Button Grid.Column="0" Content="⚡ Saldırı Testi" Click="SaldiriTesti_Click"
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
+                  Padding="12" CornerRadius="8" Background="#34495E" Foreground="White" FontWeight="Bold"/>
+          <Button Grid.Column="2" Content="✔ Bu Karakteri Seç" Click="SecimiOnayla_Click"
+                  HorizontalAlignment="Stretch" HorizontalContentAlignment="Center"
+                  Padding="12" CornerRadius="8" Background="#27AE60" Foreground="White" FontWeight="Bold"/>
+        </Grid>
+      </Grid>
+    </Border>
+  </Grid>
+</Window>

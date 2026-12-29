@@ -1,0 +1,16 @@
+/Users/fc07/Desktop/csharp_oyun/bin/Debug/net8.0-windows/SavasciOyunu
+/Users/fc07/Desktop/csharp_oyun/bin/Debug/net8.0-windows/SavasciOyunu.deps.json
+/Users/fc07/Desktop/csharp_oyun/bin/Debug/net8.0-windows/SavasciOyunu.runtimeconfig.json
+/Users/fc07/Desktop/csharp_oyun/bin/Debug/net8.0-windows/SavasciOyunu.runtimeconfig.dev.json
+/Users/fc07/Desktop/csharp_oyun/bin/Debug/net8.0-windows/SavasciOyunu.dll
+/Users/fc07/Desktop/csharp_oyun/bin/Debug/net8.0-windows/SavasciOyunu.pdb
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.AssemblyInfoInputs.cache
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.AssemblyInfo.cs
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.csproj.CoreCompileInputs.cache
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.dll
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/refint/SavasciOyunu.dll
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.pdb
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.genruntimeconfig.cache
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/ref/SavasciOyunu.dll
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciO.F365BF0D.Up2Date
