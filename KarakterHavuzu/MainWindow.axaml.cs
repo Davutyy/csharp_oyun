@@ -12,6 +12,7 @@ public partial class MainWindow : Window
     private readonly Okcu okcu = new Okcu("Orman Okçusu");
 
     private Karakter seciliKarakter;
+    private bool koyuMod = true;
 
     public MainWindow()
     {
@@ -60,5 +61,31 @@ public partial class MainWindow : Window
     private void SecimiOnayla_Click(object? sender, RoutedEventArgs e)
     {
         TxtSaldiriSonucu.Text = $"✔ Seçim Onaylandı: {seciliKarakter.Ad} ({seciliKarakter.SinifAdi}) havuzdan seçildi!";
+    }
+
+    private void TemaDegistir_Click(object? sender, RoutedEventArgs e)
+    {
+        koyuMod = !koyuMod;
+
+        if (koyuMod)
+        {
+            AnaPencere.Background = Brush.Parse("#181A24");
+            SolPanel.Background = Brush.Parse("#202432");
+            SagPanel.Background = Brush.Parse("#202432");
+            SonucKutusu.Background = Brush.Parse("#181A24");
+            TxtSinifAdi.Foreground = Brushes.White;
+            TxtAciklama.Foreground = Brush.Parse("#D0D6E8");
+            BtnTema.Content = "☀️ Açık Mod";
+        }
+        else
+        {
+            AnaPencere.Background = Brush.Parse("#EAEFF5");
+            SolPanel.Background = Brush.Parse("#FFFFFF");
+            SagPanel.Background = Brush.Parse("#FFFFFF");
+            SonucKutusu.Background = Brush.Parse("#F0F4F8");
+            TxtSinifAdi.Foreground = Brush.Parse("#1E2430");
+            TxtAciklama.Foreground = Brush.Parse("#3A4252");
+            BtnTema.Content = "🌙 Koyu Mod";
+        }
     }
 }

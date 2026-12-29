@@ -62,3 +62,4 @@
 /Users/fc07/Desktop/csharp_oyun/KarakterHavuzu/obj/Debug/net8.0/Karakter.06F7D3D6.Up2Date
 /Users/fc07/Desktop/csharp_oyun/KarakterHavuzu/obj/Debug/net8.0/KarakterHavuzu.genruntimeconfig.cache
 /Users/fc07/Desktop/csharp_oyun/KarakterHavuzu/obj/Debug/net8.0/ref/KarakterHavuzu.dll
+/Users/fc07/Desktop/csharp_oyun/KarakterHavuzu/obj/Debug/net8.0/KarakterHavuzu.sourcelink.json
