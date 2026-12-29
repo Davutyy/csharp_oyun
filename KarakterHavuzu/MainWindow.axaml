@@ -4,7 +4,8 @@
         Name="AnaPencere"
         Title="Karakter Havuzu - OOP Seçim Ekranı"
         Width="760" Height="480"
-        CanResize="False"
+        CanResize="True"
+        WindowState="Maximized"
         WindowStartupLocation="CenterScreen"
         Background="#181A24">
 
