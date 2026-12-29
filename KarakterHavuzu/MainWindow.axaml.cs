@@ -1,3 +1,5 @@
+using System;
+using System.Diagnostics;
 using Avalonia.Controls;
 using Avalonia.Interactivity;
 using Avalonia.Media;
@@ -32,6 +34,35 @@ public partial class MainWindow : Window
                 _        => savasci
             };
             ArayuzuGuncelle(seciliKarakter);
+            SesCal(seciliKarakter);
+        }
+    }
+
+    private void SesCal(Karakter k)
+    {
+        if (!OperatingSystem.IsMacOS()) return;
+
+        string sesYolu = k switch
+        {
+            Savasci => "/System/Library/Sounds/Hero.aiff",
+            Buyucu  => "/System/Library/Sounds/Glass.aiff",
+            Okcu    => "/System/Library/Sounds/Pop.aiff",
+            _       => "/System/Library/Sounds/Tink.aiff"
+        };
+
+        try
+        {
+            Process.Start(new ProcessStartInfo
+            {
+                FileName = "afplay",
+                Arguments = sesYolu,
+                UseShellExecute = false,
+                CreateNoWindow = true
+            });
+        }
+        catch
+        {
+            // Ses çalınamazsa uygulamayı durdurma
         }
     }
 

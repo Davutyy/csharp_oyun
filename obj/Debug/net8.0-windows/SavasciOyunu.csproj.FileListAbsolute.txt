@@ -14,3 +14,4 @@
 /Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.genruntimeconfig.cache
 /Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/ref/SavasciOyunu.dll
 /Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciO.F365BF0D.Up2Date
+/Users/fc07/Desktop/csharp_oyun/obj/Debug/net8.0-windows/SavasciOyunu.sourcelink.json
